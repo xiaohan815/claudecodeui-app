@@ -1,0 +1,16 @@
+{
+  "id": "claudecodeui-app",
+  "name": "claudecodeui-app",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "eslint . --fix"
+  },
+  "devDependencies": {
+    "sass": "^1.77.8",
+    "sass-loader": "^10.5.2"
+  },
+  "dependencies": {
+    "pinia": "^2.1.7",
+    "moment": "^2.30.1"
+  }
+}
